@@ -1,5 +1,5 @@
 ![](https://ibb.co/HHkLcSG)
-<center><img width="608" alt="Screenshot 2566-11-11 at 21 46 37" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/036afaeb-a0c0-4083-9cef-be7321674c6f"height=400 ></center>
+<center><img width="608"height=400 alt="Screenshot 2566-11-11 at 21 46 37" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/036afaeb-a0c0-4083-9cef-be7321674c6f" ></center>
 <center><img width="633" alt="Screenshot 2566-11-11 at 21 53 30" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/d2cac2f3-7a27-4ab4-ad8b-ba3a9a0777a0"height=400 ></center>
 <center><img width="559" alt="Screenshot 2566-11-11 at 22 03 34" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c6c6ef39-a280-41c8-a0a2-4f08afaeffd4"height=400 ></center>
 <center><img width="317" alt="Screenshot 2566-11-11 at 22 03 54" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/41b95343-154a-4d4e-a1e4-6b810b357a88"height=400 ></center>
