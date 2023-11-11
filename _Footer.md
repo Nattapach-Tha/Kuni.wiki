@@ -1,7 +1,7 @@
 ![](https://ibb.co/HHkLcSG)
 <img width="608" alt="Screenshot 2566-11-11 at 21 46 37" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/036afaeb-a0c0-4083-9cef-be7321674c6f">
-<img width="633" alt="Screenshot 2566-11-11 at 21 53 30" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/d2cac2f3-7a27-4ab4-ad8b-ba3a9a0777a0"h >
-<img width="559" alt="Screenshot 2566-11-11 at 22 03 34" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c6c6ef39-a280-41c8-a0a2-4f08afaeffd4" >
+<img width="633" alt="Screenshot 2566-11-11 at 21 53 30" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/d2cac2f3-7a27-4ab4-ad8b-ba3a9a0777a0">
+<img width="559" alt="Screenshot 2566-11-11 at 22 03 34" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c6c6ef39-a280-41c8-a0a2-4f08afaeffd4">
 <img width="317" alt="Screenshot 2566-11-11 at 22 03 54" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/41b95343-154a-4d4e-a1e4-6b810b357a88" >
 <img width="370" alt="Screenshot 2566-11-11 at 22 07 19" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/82175a4c-bdae-4aa7-a15d-e392f32c06e9">
 <img width="161" alt="Screenshot 2566-11-11 at 22 08 13" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c188e100-cf25-44be-9692-8681390cc390" >
