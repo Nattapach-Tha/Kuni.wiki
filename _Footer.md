@@ -1,5 +1,5 @@
 ![](https://ibb.co/HHkLcSG)
-<img width="608"height=400 alt="Screenshot 2566-11-11 at 21 46 37" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/036afaeb-a0c0-4083-9cef-be7321674c6f" >
+<img width="608" alt="Screenshot 2566-11-11 at 21 46 37" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/036afaeb-a0c0-4083-9cef-be7321674c6f">
 <img width="633" alt="Screenshot 2566-11-11 at 21 53 30" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/d2cac2f3-7a27-4ab4-ad8b-ba3a9a0777a0"h >
 <img width="559" alt="Screenshot 2566-11-11 at 22 03 34" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c6c6ef39-a280-41c8-a0a2-4f08afaeffd4" >
 <img width="317" alt="Screenshot 2566-11-11 at 22 03 54" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/41b95343-154a-4d4e-a1e4-6b810b357a88" >
@@ -11,5 +11,5 @@
 <img width="129" alt="Screenshot 2566-11-11 at 22 10 24" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/4e4f79ad-89a4-460d-8c98-8899e3091616">
 <img width="129" alt="Screenshot 2566-11-11 at 22 10 31" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/8427d7f5-d3ef-432d-a53c-a5fdad24675d">
 ![LINE_ALBUM_ปัญหาที่พบ_231111_3](https://github.com/Nattapach-Tha/Kuni/assets/150532417/b6c9ec66-bec7-4794-8ce9-dd5ea58e00e7)>
-[LINE_ALBUM_ปัญหาที่พบ_231111_1](https://github.com/Nattapach-Tha/Kuni/assets/150532417/88cab867-5cd3-4f88-a66c-610458d6b931)>
+![LINE_ALBUM_ปัญหาที่พบ_231111_1](https://github.com/Nattapach-Tha/Kuni/assets/150532417/88cab867-5cd3-4f88-a66c-610458d6b931)>
 ![LINE_ALBUM_ปัญหาที่พบ_231111_2](https://github.com/Nattapach-Tha/Kuni/assets/150532417/338e71a8-fe67-4930-a8cf-d92e165e7627)>
