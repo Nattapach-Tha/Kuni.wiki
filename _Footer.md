@@ -1,15 +1,15 @@
 ![](https://ibb.co/HHkLcSG)
-<img width="608" alt="Screenshot 2566-11-11 at 21 46 37" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/036afaeb-a0c0-4083-9cef-be7321674c6f">
-<img width="633" alt="Screenshot 2566-11-11 at 21 53 30" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/d2cac2f3-7a27-4ab4-ad8b-ba3a9a0777a0">
-<img width="559" alt="Screenshot 2566-11-11 at 22 03 34" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c6c6ef39-a280-41c8-a0a2-4f08afaeffd4">
-<img width="317" alt="Screenshot 2566-11-11 at 22 03 54" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/41b95343-154a-4d4e-a1e4-6b810b357a88">
-<img width="370" alt="Screenshot 2566-11-11 at 22 07 19" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/82175a4c-bdae-4aa7-a15d-e392f32c06e9">
-<img width="161" alt="Screenshot 2566-11-11 at 22 08 13" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c188e100-cf25-44be-9692-8681390cc390">
-<img width="144" alt="Screenshot 2566-11-11 at 22 08 45" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/7826fc6f-207c-4c1c-b7f2-a111e3102ded">
-<img width="321" alt="Screenshot 2566-11-11 at 22 09 10" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/26e1962a-dfa0-4ed1-80e9-9850a9a9f3a0">
-<img width="139" alt="Screenshot 2566-11-11 at 22 09 54" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/7dd98332-3c0b-4bde-9d73-6b9a728deeaf">
-<img width="129" alt="Screenshot 2566-11-11 at 22 10 24" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/4e4f79ad-89a4-460d-8c98-8899e3091616">
-<img width="129" alt="Screenshot 2566-11-11 at 22 10 31" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/8427d7f5-d3ef-432d-a53c-a5fdad24675d">
-![LINE_ALBUM_ปัญหาที่พบ_231111_3](https://github.com/Nattapach-Tha/Kuni/assets/150532417/b6c9ec66-bec7-4794-8ce9-dd5ea58e00e7)
-![LINE_ALBUM_ปัญหาที่พบ_231111_1](https://github.com/Nattapach-Tha/Kuni/assets/150532417/88cab867-5cd3-4f88-a66c-610458d6b931)
-![LINE_ALBUM_ปัญหาที่พบ_231111_2](https://github.com/Nattapach-Tha/Kuni/assets/150532417/338e71a8-fe67-4930-a8cf-d92e165e7627)
+<center><img width="608" alt="Screenshot 2566-11-11 at 21 46 37" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/036afaeb-a0c0-4083-9cef-be7321674c6f"height=400 ></center>
+<center><img width="633" alt="Screenshot 2566-11-11 at 21 53 30" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/d2cac2f3-7a27-4ab4-ad8b-ba3a9a0777a0"height=400 ></center>
+<center><img width="559" alt="Screenshot 2566-11-11 at 22 03 34" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c6c6ef39-a280-41c8-a0a2-4f08afaeffd4"height=400 ></center>
+<center><img width="317" alt="Screenshot 2566-11-11 at 22 03 54" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/41b95343-154a-4d4e-a1e4-6b810b357a88"height=400 ></center>
+<center><img width="370" alt="Screenshot 2566-11-11 at 22 07 19" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/82175a4c-bdae-4aa7-a15d-e392f32c06e9"height=400 ></center>
+<center><img width="161" alt="Screenshot 2566-11-11 at 22 08 13" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/c188e100-cf25-44be-9692-8681390cc390"height=400 ></center>
+<center><img width="144" alt="Screenshot 2566-11-11 at 22 08 45" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/7826fc6f-207c-4c1c-b7f2-a111e3102ded"height=400 ></center>
+<center><img width="321" alt="Screenshot 2566-11-11 at 22 09 10" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/26e1962a-dfa0-4ed1-80e9-9850a9a9f3a0"height=400 ></center>
+<center><img width="139" alt="Screenshot 2566-11-11 at 22 09 54" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/7dd98332-3c0b-4bde-9d73-6b9a728deeaf"height=400 ></center>
+<center><img width="129" alt="Screenshot 2566-11-11 at 22 10 24" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/4e4f79ad-89a4-460d-8c98-8899e3091616"height=400 ></center>
+<center><img width="129" alt="Screenshot 2566-11-11 at 22 10 31" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/8427d7f5-d3ef-432d-a53c-a5fdad24675d"height=400 ></center>
+<center>![LINE_ALBUM_ปัญหาที่พบ_231111_3](https://github.com/Nattapach-Tha/Kuni/assets/150532417/b6c9ec66-bec7-4794-8ce9-dd5ea58e00e7)height=400 ></center>
+<center>![LINE_ALBUM_ปัญหาที่พบ_231111_1](https://github.com/Nattapach-Tha/Kuni/assets/150532417/88cab867-5cd3-4f88-a66c-610458d6b931)height=400 ></center>
+<center>![LINE_ALBUM_ปัญหาที่พบ_231111_2](https://github.com/Nattapach-Tha/Kuni/assets/150532417/338e71a8-fe67-4930-a8cf-d92e165e7627)height=400 ></center>
