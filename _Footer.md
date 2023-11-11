@@ -23,3 +23,5 @@
 ![LINE_ALBUM_ปัญหาที่พบ_231111_3](https://github.com/Nattapach-Tha/Kuni/assets/150532417/b6c9ec66-bec7-4794-8ce9-dd5ea58e00e7)>
 ![LINE_ALBUM_ปัญหาที่พบ_231111_1](https://github.com/Nattapach-Tha/Kuni/assets/150532417/88cab867-5cd3-4f88-a66c-610458d6b931)>
 ![LINE_ALBUM_ปัญหาที่พบ_231111_2](https://github.com/Nattapach-Tha/Kuni/assets/150532417/338e71a8-fe67-4930-a8cf-d92e165e7627)>
+![LINE_ALBUM_ปัญหาที่พบ_231111_1](https://github.com/Nattapach-Tha/Kuni/assets/150532417/671e39b5-a52a-43e2-85bf-ec3b9d86649f)
+![LINE_ALBUM_ปัญหาที่พบ_231111_3](https://github.com/Nattapach-Tha/Kuni/assets/150532417/44b55643-37e2-4bad-b668-4c0206534716)
