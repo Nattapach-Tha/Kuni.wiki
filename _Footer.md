@@ -14,6 +14,7 @@
 <img width="869" alt="Screenshot 2566-11-11 at 22 42 05" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/cbac1629-1331-479a-8716-d18872b2205a">
 <img width="438" alt="Screenshot 2566-11-11 at 22 44 13" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/256c0492-bad2-44ba-8d99-17eee2778d2c">
 <img width="500" alt="Screenshot 2566-11-11 at 23 06 55" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/b67ea757-eb73-4af9-ae2c-5ee165f91b46">
+![96696](https://github.com/Nattapach-Tha/Kuni/assets/150532417/0ee68ede-82a9-4415-9745-bcc3b556ab5f)
 
 
 ![96693](https://github.com/Nattapach-Tha/Kuni/assets/150532417/b8b7971a-2522-45c2-99c7-0e14296e913b)
