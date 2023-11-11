@@ -13,7 +13,7 @@
 <img width="532" alt="Screenshot 2566-11-11 at 22 34 04" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/6a61bf30-f223-4187-943e-2eae1b839363">
 <img width="869" alt="Screenshot 2566-11-11 at 22 42 05" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/cbac1629-1331-479a-8716-d18872b2205a">
 <img width="438" alt="Screenshot 2566-11-11 at 22 44 13" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/256c0492-bad2-44ba-8d99-17eee2778d2c">
-<img width="1066" alt="Screenshot 2566-11-11 at 22 52 14" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/f1108477-665c-41b7-8227-fa391c2772bb">
+<img width="800" alt="Screenshot 2566-11-11 at 22 52 14" src="https://github.com/Nattapach-Tha/Kuni/assets/150532417/f1108477-665c-41b7-8227-fa391c2772bb">
 
 
 ![LINE_ALBUM_ปัญหาที่พบ_231111_3](https://github.com/Nattapach-Tha/Kuni/assets/150532417/b6c9ec66-bec7-4794-8ce9-dd5ea58e00e7)>
